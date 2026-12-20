@@ -1,0 +1,32 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Item Exemplo 1",
+      "priceCents": 2500
+    },
+    {
+      "id": "p2",
+      "name": "Item Exemplo 2",
+      "priceCents": 4990
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1797776151628",
+      "productId": "p1",
+      "productName": "Item Exemplo 1",
+      "amountCents": 2500,
+      "pixKeyMasked": "***.336.296-**",
+      "status": "pending",
+      "payload": "00020126330014br.gov.bcb.pix011112833629613520400005303986540525.005802BR5907PIX PAY6006REDUTO62200516ord17977761516286304591C",
+      "qrDataUrl": "data:image/png;base64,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",
+      "createdAt": "2026-12-20T14:15:51.727Z"
+    }
+  ],
+  "config": {
+    "pixKey": "12833629613",
+    "merchantName": "PIX PAY",
+    "merchantCity": "REDUTO"
+  }
+}
