@@ -1,0 +1,9 @@
+{
+  "appId": "app.pixpay.prototipo",
+  "appName": "PixPay App",
+  "webDir": "public",
+  "server": {
+    "url": "https://example.invalid",
+    "cleartext": false
+  }
+}
